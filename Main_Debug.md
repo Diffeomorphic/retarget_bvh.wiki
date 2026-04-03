@@ -40,7 +40,7 @@ With the final target armature selected, press Load And Rename BVH File (.bvh).
 
 ![410 LAR options.png](images/1395349076-410_LAR_options.png)
 
-Choose the bvh file in the file selector. The options are the same as for [Load And Retarget](Main_https:__bitbucket.org_Diffeomorphic_retarget_bvh_wiki_Main_Load_And_Retarget).
+Choose the bvh file in the file selector. The options are the same as for [Load And Retarget](Main_Main_Load_And_Retarget).
 
 ![load and rename.png](images/2729703855-load_and_rename.png)
 
