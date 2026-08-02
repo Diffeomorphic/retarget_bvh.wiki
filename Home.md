@@ -40,3 +40,7 @@ The BVH and FBX Retargeter can be downloaded from the following locations:
 * [How retargeting works](How_retargeting_works)
 * Scripting
     * [List of operators defined by the BVH Retargeter](List_of_operators_defined_by_the_BVH_Retargeter)
+
+**Note.** by Alessandro
+
+The bvh retargeter does not handle bone translations, except for the hip bone. This is a known limitation so animations including bone translations cannot be retargeted.
