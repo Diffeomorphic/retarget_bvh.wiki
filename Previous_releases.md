@@ -10,6 +10,7 @@
 * [4.5.0](https://www.dropbox.com/scl/fi/z140z8ai58zw89zv1cl2e/retarget_bvh-4.5.0.zip?rlkey=1cs5th0jau8tm12dc1a6ofhb3)
 * [5.0.0](https://www.dropbox.com/scl/fi/0ftrenp005ub78ov5fek0/retarget_bvh-5.0.0.zip?rlkey=c27jhf4pxc3scpu0ffmil197d)
 * [5.1.0](https://www.dropbox.com/scl/fi/qozj9a8jfidcwjwo4g0xf/retarget_bvh-5.1.0.zip?rlkey=0aabdno78nxq7byl7fe16mqj6&st=a3aeo55q)
+* [5.2.0](https://www.dropbox.com/scl/fi/sl5vlvnc5xza4bpi71kad/retarget_bvh-5.2.0.zip?rlkey=sn3bkdsn77eryl5qxzu1y16gt&st=bfdpizvg)
 
 ### MakeWalk ###
 
