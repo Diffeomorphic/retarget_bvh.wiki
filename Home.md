@@ -6,7 +6,7 @@ The BVH and FBX Retargeter can be downloaded from the following locations:
 
 ### Links to download pages ###
 
-[Stable version 5.1.0](https://www.dropbox.com/scl/fi/qozj9a8jfidcwjwo4g0xf/retarget_bvh-5.1.0.zip?rlkey=0aabdno78nxq7byl7fe16mqj6&st=a3aeo55q) 
+[Stable version 5.2.0](https://www.dropbox.com/scl/fi/sl5vlvnc5xza4bpi71kad/retarget_bvh-5.2.0.zip?rlkey=sn3bkdsn77eryl5qxzu1y16gt&st=bfdpizvg) 
 
 [Previous releases](Previous_releases)
 
