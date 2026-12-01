@@ -44,3 +44,9 @@ The BVH and FBX Retargeter can be downloaded from the following locations:
 **Note.** by Alessandro
 
 The bvh retargeter does not handle bone translations, except for the hip bone. This is a known limitation so animations including bone translations cannot be retargeted.
+
+Make sure you have "Blender BVH" and "Native FBX" disabled in the addon preferences, as those never worked fine.
+
+blender > preferences > addons > bvh retargeter
+
+<img width="221" height="456" alt="native-fbx" src="https://github.com/user-attachments/assets/3df7d861-b334-423d-9857-200d07be4316" />
